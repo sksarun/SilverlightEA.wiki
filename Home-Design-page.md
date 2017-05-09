@@ -1,0 +1,1 @@
+Inventory for EA project
